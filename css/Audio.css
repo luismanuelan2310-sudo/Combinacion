@@ -1,0 +1,62 @@
+/* ===== GENERAL ===== */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #27A9F5;
+  color: #333;
+}
+
+header {
+  background-color: #27A9F5;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+}
+
+nav ul {
+  list-style: none;
+  background-color: #5DF05D;
+  padding: 10px;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav ul li a:hover {
+  text-decoration: underline;
+}
+
+.principal {
+  text-align: center;
+  padding: 40px;
+}
+
+/* ===== AUDIO TEXTO Y COLOR ===== */
+.Audio {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.Audio div {
+  background-color: #27A9F5;
+  border-radius: 10px;
+  padding: 10px 20px;
+  width: 60%;
+  text-align: center;
+  box-shadow: 0 0 10px #000000;
+}
+
+.Audio p {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
